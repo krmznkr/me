@@ -18,7 +18,7 @@
   "dependencies": {
     "@fontsource-variable/geist": "^5.3.1",
     "@fontsource-variable/geist-mono": "^5.3.1",
-    "@sentry/browser": "10.78.0",
+    "@sentry/browser": "10.78.2",
     "@stylexjs/stylex": "0.19.2",
     "astro": "^7.4.12",
     "posthog-js": "^1.457.12",
